@@ -214,3 +214,66 @@ The following operations were tested successfully:
 
 ### Add Task
 ![Add Task Form](screenshots/add-task.png)
+### Activity 2: Backend Controller Code Review
+
+**File reviewed:** `server/controllers/taskController.js`
+
+**Prompt used:**
+
+"Review my TaskFlow backend controller (taskController.js). Check the CRUD operations, input validation, error handling, HTTP status codes, and potential bugs. Explain your findings in simple terms. Do not modify any code."
+
+**Suggestions provided by CodeZero:**
+
+- Validate that task titles are strings before calling `.trim()`.
+- Protect against missing or invalid request bodies.
+- Improve update validation for empty titles.
+- Distinguish invalid MongoDB IDs from invalid date values.
+- Add pagination to improve performance as the number of tasks grows.
+- Consider authentication and task ownership checks.
+- Improve update operations and validation consistency.
+
+**Outcome:** CodeZero reviewed the backend controller and identified potential validation, error-handling, and scalability improvements without modifying the code.
+
+**Independent verification:** Suggestions are pending manual verification and testing.
+### Activity 3: MongoDB Schema Review
+
+**File reviewed:** `server/models/Task.js`
+
+**Prompt used:**
+
+"Review my TaskFlow MongoDB Task model (server/models/Task.js). Check the schema design, required fields, data types, default values, enum validation, timestamps, and potential data integrity issues. Explain your findings in simple terms. Do not modify my code."
+
+**Suggestions provided by CodeZero:**
+
+- Add a maximum length for task descriptions.
+- Consider validation for due dates.
+- Maintain consistent capitalization for priority and status values.
+- Improve error messages for invalid dates.
+- Consider adding user ownership for multi-user support.
+- Consider database indexes for frequently filtered fields.
+- Add controller-level validation for clearer API responses.
+
+**Outcome:** CodeZero reviewed the MongoDB schema, identified good design choices and suggested data integrity and scalability improvements. No code was modified.
+
+**Independent verification:** Suggestions are pending manual verification and testing.
+### Activity 4: Frontend Accessibility and Usability Review
+
+**File reviewed:** `client/src/App.jsx`
+
+**Prompt used:**
+
+"Review my TaskFlow React frontend for accessibility and usability. Check form labels, buttons, keyboard navigation, modal accessibility, error messages, loading states, and responsive usability. Explain any problems and suggest improvements in simple terms. Do not modify my code."
+
+**Suggestions provided by CodeZero:**
+
+- Associate form labels with their input fields using `htmlFor` and `id`.
+- Add accessible names to search, filter, edit, delete, and refresh controls.
+- Improve modal accessibility with dialog roles and keyboard focus management.
+- Add accessible announcements for loading and error messages.
+- Prevent repeated form submissions while saving.
+- Improve mobile navigation and small-screen layouts.
+- Improve touch target sizes, text readability, and reduced-motion support.
+
+**Outcome:** CodeZero completed an accessibility and usability review and provided improvement suggestions without modifying the source code.
+
+**Independent verification:** Suggestions are pending manual verification and testing.
