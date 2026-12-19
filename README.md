@@ -204,3 +204,13 @@ The following operations were tested successfully:
 - Invalid task IDs and validation errors are handled by backend middleware.
 
 **Note:** These are manual API tests performed using Postman. Automated test coverage has not yet been added.
+## Screenshots
+
+### Dashboard
+![TaskFlow Dashboard](screenshots/dashboard.png)
+
+### Task List
+![Task List](screenshots/task-list.png)
+
+### Add Task
+![Add Task Form](screenshots/add-task.png)
