@@ -8,7 +8,7 @@ import {
 } from "lucide-react";
 import "./App.css";
 
-const API = "http://localhost:5001/api/tasks";
+const API = import.meta.env.VITE_API_URL || "http://localhost:5001/api/tasks";
 
 const emptyForm = {
   title: "",
